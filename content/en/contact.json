@@ -1,0 +1,16 @@
+{
+  "meta": { "title": "Contact | MIND Training Company", "description": "Get in touch with MIND by WhatsApp, phone or email, or send us a message." },
+  "hero": { "title": "Contact us", "text": "Questions about a track, fees or working together? We'd love to hear from you." },
+  "channels": { "whatsapp": "WhatsApp", "phone": "Phone", "email": "Email", "address": "Office", "social": "Follow us" },
+  "employers": { "kicker": "For employers", "title": "Looking for ready talent?", "text": "If your company wants people who can deliver from day one, let's talk about working together." },
+  "form": {
+    "title": "Send us a message",
+    "name": "Your name",
+    "contact": "Email or phone",
+    "topic": "Topic",
+    "topics": ["Training programs", "Fees", "Working with MIND (employers)", "Something else"],
+    "message": "Message",
+    "submit": "Send message",
+    "note": "We usually reply within one working day."
+  }
+}

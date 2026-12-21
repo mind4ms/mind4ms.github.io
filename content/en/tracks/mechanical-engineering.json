@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Mechanical Engineering track | MIND",
+    "description": "The MIND Mechanical Engineering track: 500 hours of hands-on training, a graduation project and a certificate of completion."
+  },
+  "name": "Mechanical Engineering",
+  "title": "Mechanical Engineering track",
+  "summary": "Build hands-on skill with the tools and standards mechanical engineers use on real jobs.",
+  "intro": "Turn mechanical engineering theory into practical design skill. Work with the drawings, calculations and standards used on real projects, and finish with a project that proves what you can do.",
+  "for": {
+    "title": "Practical skills for mechanical engineers",
+    "text": "If you know the theory but want to feel ready on your first day at work, this track is for you.",
+    "items": [
+      {
+        "who": "Final-year mechanical engineering students",
+        "text": "who want hands-on design experience."
+      },
+      {
+        "who": "Fresh graduates",
+        "text": "preparing for design, site or maintenance roles."
+      },
+      {
+        "who": "Early-career engineers",
+        "text": "who want stronger practical skills and professional habits."
+      }
+    ]
+  },
+  "learn": {
+    "title": "Skills you'll use on real projects",
+    "sample_note": "Sample modules: replace with MIND's syllabus",
+    "modules": [
+      {
+        "title": "Mechanical drawings and CAD",
+        "text": "Produce and read the drawings mechanical teams depend on."
+      },
+      {
+        "title": "HVAC design basics",
+        "text": "Calculate loads and lay out heating, ventilation and cooling systems."
+      },
+      {
+        "title": "Plumbing and fire-fighting systems",
+        "text": "Understand how building water and fire systems are designed."
+      },
+      {
+        "title": "Equipment selection",
+        "text": "Choose pumps, fans and equipment to suit the job."
+      },
+      {
+        "title": "Codes and standards",
+        "text": "Check work against the standards used in the industry."
+      },
+      {
+        "title": "Technical reporting",
+        "text": "Document your work clearly for engineers and clients."
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Project Management track | MIND",
+    "description": "The MIND Project Management track: 500 hours of hands-on training, a graduation project and a certificate of completion."
+  },
+  "name": "Project Management",
+  "title": "Project Management track",
+  "summary": "Learn to plan, schedule and steer the work so projects finish on time and on budget.",
+  "intro": "Learn how projects are really run: planning the work, managing time and cost, and keeping people aligned. Practice with realistic project scenarios and finish with a project of your own.",
+  "for": {
+    "title": "For engineers who want to lead the work",
+    "text": "If you know the theory but want to feel ready on your first day at work, this track is for you.",
+    "items": [
+      {
+        "who": "Engineering students and graduates",
+        "text": "interested in planning and coordination roles."
+      },
+      {
+        "who": "Site and design engineers",
+        "text": "who want to take on more responsibility for delivery."
+      },
+      {
+        "who": "Early-career professionals",
+        "text": "who want structured project skills and professional habits."
+      }
+    ]
+  },
+  "learn": {
+    "title": "Skills you'll use on real projects",
+    "sample_note": "Sample modules: replace with MIND's syllabus",
+    "modules": [
+      {
+        "title": "Project lifecycle and scope",
+        "text": "Define what a project must deliver and how it moves from start to finish."
+      },
+      {
+        "title": "Planning and scheduling",
+        "text": "Build schedules, find the critical path and track progress."
+      },
+      {
+        "title": "Cost control",
+        "text": "Prepare budgets, follow spending and report on cost."
+      },
+      {
+        "title": "Risk and quality",
+        "text": "Spot risks early and keep work to the required standard."
+      },
+      {
+        "title": "Contracts and documentation",
+        "text": "Understand contracts, change orders and project records."
+      },
+      {
+        "title": "Leadership and communication",
+        "text": "Run meetings, report clearly and keep stakeholders aligned."
+      }
+    ]
+  }
+}

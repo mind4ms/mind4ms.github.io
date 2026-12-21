@@ -1,0 +1,32 @@
+{
+  "meta": { "title": "Apply | MIND Training Company", "description": "Apply to the MIND Core Training Program in a few minutes. Choose your track and we'll contact you about the next starting group." },
+  "hero": { "title": "Apply to MIND", "text": "It takes a few minutes. Tell us a little about yourself and the track you're interested in." },
+  "steps": {
+    "kicker": "What happens next",
+    "title": "Three simple steps",
+    "items": [
+      { "title": "Send your application", "text": "Fill in the form. It only takes a few minutes." },
+      { "title": "We contact you", "text": "Our team reaches out to answer your questions and share fees." },
+      { "title": "Join the next group", "text": "Start your track with the next starting group." }
+    ]
+  },
+  "whatsapp_prompt": "Prefer to chat?",
+  "email_prompt": "Email us",
+  "form": {
+    "name": "Full name",
+    "phone": "Phone",
+    "email": "Email",
+    "track": "Track",
+    "choose": "Choose one",
+    "status": "Current status",
+    "status_options": ["University student", "Fresh graduate", "Working"],
+    "university": "University",
+    "major": "Major",
+    "year": "Graduation year",
+    "why": "Why do you want to join MIND?",
+    "optional": "Optional",
+    "submit": "Submit application",
+    "or": "or",
+    "whatsapp": "apply on WhatsApp"
+  }
+}

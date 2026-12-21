@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Civil Engineering track | MIND",
+    "description": "The MIND Civil Engineering track: 500 hours of hands-on training, a graduation project and a certificate of completion."
+  },
+  "name": "Civil Engineering",
+  "title": "Civil Engineering track",
+  "summary": "Get comfortable with the drawings, planning and site practice that civil projects run on.",
+  "intro": "Step out of the lecture hall and into the work civil engineers actually do. Practice on real-world tasks, build the habits teams rely on, and finish with a project that shows what you can deliver.",
+  "for": {
+    "title": "Made for the step between study and work",
+    "text": "If you know the theory but want to feel ready on your first day at work, this track is for you.",
+    "items": [
+      {
+        "who": "Final-year civil engineering students",
+        "text": "who want a head start before graduation."
+      },
+      {
+        "who": "Fresh graduates",
+        "text": "preparing for their first role on a design team or a site."
+      },
+      {
+        "who": "Early-career engineers",
+        "text": "who want stronger practical skills and professional habits."
+      }
+    ]
+  },
+  "learn": {
+    "title": "Skills you'll use on real projects",
+    "sample_note": "Sample modules: replace with MIND's syllabus",
+    "modules": [
+      {
+        "title": "Reading and producing drawings",
+        "text": "Work confidently with plans, sections and details the way project teams share them."
+      },
+      {
+        "title": "Structural design practice",
+        "text": "Apply analysis and design methods to realistic elements and check them against codes."
+      },
+      {
+        "title": "Quantities and cost estimation",
+        "text": "Take off quantities and prepare estimates a project can actually use."
+      },
+      {
+        "title": "Planning and scheduling",
+        "text": "Break work into activities, sequence them and track progress."
+      },
+      {
+        "title": "Site practice and safety",
+        "text": "Understand how work is organized, supervised and kept safe on site."
+      },
+      {
+        "title": "Technical reporting",
+        "text": "Write clear reports and present your work to engineers and clients."
+      }
+    ]
+  }
+}

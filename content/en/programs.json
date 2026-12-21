@@ -1,0 +1,18 @@
+{
+  "meta": { "title": "Programs | MIND Core Training Program", "description": "The MIND Core Training Program: 500 hours of hands-on training across four tracks, structured as 60% practical, 30% professional and 10% graduation project." },
+  "hero": { "title": "The Core Training Program", "text": "500 hours of hands-on training that turn what you studied into what you can do, in four engineering tracks." },
+  "tracks": { "kicker": "Four tracks", "title": "Choose the track that fits you", "text": "Every track shares the same structure and values, focused on the work of its discipline." },
+  "structure": { "kicker": "Program structure", "title": "How your 500 hours are spent" },
+  "parts": { "kicker": "Three parts", "title": "From practice to proof", "text": "You build technical skill, grow professional habits, then show what you can deliver." },
+  "shared": { "kicker": "What every track builds", "title": "Our 4Ms model", "text": "We shape well-rounded professionals guided by four core principles." },
+  "admission": {
+    "kicker": "Joining MIND",
+    "title": "Simple to start",
+    "items": [
+      { "title": "Apply anytime", "text": "We'll contact you about the next starting group for your track." },
+      { "title": "Fees on request", "text": "Apply or contact us and we'll share fees and options." },
+      { "title": "Certificate", "text": "Receive a MIND certificate of completion when you finish." },
+      { "title": "Who can join", "text": "University students, fresh graduates and early-career engineers." }
+    ]
+  }
+}

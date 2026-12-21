@@ -1,0 +1,16 @@
+{
+  "meta": { "title": "About MIND | Masters Inspire Nexus Development", "description": "Who we are, our vision, mission, core belief and the 4Ms values behind MIND Training Company." },
+  "hero": { "title": "About MIND", "text": "We exist to close the gap between what you learn at university and what the workplace expects from you on day one." },
+  "who": {
+    "kicker": "Who we are",
+    "title": "A practical training and career-readiness company",
+    "paragraphs": [
+      "MIND was established to bridge the gap between academic learning and real-world workplace demands.",
+      "We begin in the engineering sector, building on its precision, structured methods and hands-on approach, while growing a model designed to expand into more professional fields over time."
+    ]
+  },
+  "vision": { "title": "Our vision", "text": "To be the leading and most trusted hub redefining professional readiness, cultivating competitive, market-ready talent capable of driving innovation and sustainable growth across engineering and diverse career sectors." },
+  "mission": { "title": "Our mission", "text": "To bridge the gap between academic education and real-world market demands by delivering a hands-on training experience built on engineering precision and modern industry standards, starting with engineering and expanding into diverse fields." },
+  "values": { "kicker": "Our values", "title": "The 4Ms we hold ourselves to", "text": "Each letter of our mark carries one of the four Ms." },
+  "stands": { "kicker": "Our name", "title": "What MIND stands for", "text": "" }
+}

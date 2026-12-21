@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "MIND Training Company | Bridging education and the real workplace",
+    "description": "MIND is a practical training and career-readiness company. 500 hours of hands-on training in Civil, Electrical and Mechanical Engineering and Project Management."
+  },
+  "hero": {
+    "kicker": "MIND Training Company",
+    "title": "Bridging the gap between education",
+    "title_accent": "and the real workplace",
+    "text": "A practical training and career-readiness company that prepares you to deliver real value from day one, through hands-on training, professional discipline and a clear development model.",
+    "secondary": "Explore programs",
+    "note": "Starting with engineering, growing into more professional fields.",
+    "logo_alt": "The MIND logo: the letters M, I, N and D in burgundy, copper, navy and brown, with the D shaped as a gear"
+  },
+  "stands": {
+    "kicker": "What MIND stands for",
+    "title": "Masters Inspire Nexus Development",
+    "text": "MIND is built to close the gap between academic learning and what the workplace actually asks of you. We begin in engineering, with its precision and hands-on approach, and grow from there."
+  },
+  "tracks": {
+    "kicker": "Core Training Program",
+    "title": "Choose your track",
+    "text": "Four tracks, one shared approach: practical work, professional habits and a graduation project that shows what you can do.",
+    "link": "How the program works"
+  },
+  "structure": { "kicker": "How your time is spent", "title": "Mostly doing, not just listening" },
+  "ms": { "kicker": "Our 4Ms model", "title": "Who you'll become with MIND", "text": "We shape well-rounded professionals guided by four core principles." },
+  "audience": {
+    "kicker": "Who MIND is for",
+    "title": "Wherever you are, there's a next step",
+    "items": [
+      { "title": "University students", "text": "Start preparing before you graduate, so your first job isn't your first time doing the work.", "link_label": "Apply as a student", "link": "apply" },
+      { "title": "Fresh graduates", "text": "Turn your degree into practical skill and the professional habits employers are looking for.", "link_label": "Apply as a graduate", "link": "apply" },
+      { "title": "Employers", "text": "Looking for people who are ready from day one? Talk to us about working together.", "link_label": "Get in touch", "link": "contact" }
+    ]
+  },
+  "faq": { "kicker": "Questions", "title": "Frequently asked questions", "more": "See all questions", "count": 4 }
+}

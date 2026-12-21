@@ -1,0 +1,85 @@
+{
+  "brand_tagline": "Masters Inspire Nexus Development",
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "programs": "Programs",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "apply": "Apply Now",
+    "lang_switch": "العربية",
+    "menu": "Open menu",
+    "skip": "Skip to content",
+    "home_label": "MIND home"
+  },
+  "address": "Office address",
+  "whatsapp_label": "WhatsApp us",
+  "whatsapp_message": "Hello MIND, I'd like to know more about your training program.",
+  "view_track": "View track",
+  "cta": {
+    "title": "Ready to take the next step?",
+    "text": "Apply in a few minutes, or message us on WhatsApp. We'll help you choose the right track."
+  },
+  "stands": [
+    { "letter": "M", "word": "Masters", "text": "Learn from people who do the work." },
+    { "letter": "I", "word": "Inspire", "text": "Find the confidence to take the next step." },
+    { "letter": "N", "word": "Nexus", "text": "Where education meets the real workplace." },
+    { "letter": "D", "word": "Development", "text": "A clear model for growing as a professional." }
+  ],
+  "four_ms": [
+    { "initial": "M", "name": "Masterful", "trainee": "Hands-on expertise, carrying out tasks with precision to real-world standards.", "company": "Deep craft and expertise, shown in every detail we deliver.", "short": "hands-on skill, carried out with precision." },
+    { "initial": "M", "name": "Mature", "trainee": "Professional composure, structured thinking and sound judgment at work.", "company": "Measured judgment that earns trust over time.", "short": "composure, structured thinking and sound judgment." },
+    { "initial": "M", "name": "Moral", "trainee": "Strong work ethics, accountability and integrity: a dependable team member.", "company": "Integrity in every promise, to people and to partners.", "short": "work ethics, accountability and integrity." },
+    { "initial": "M", "name": "Modern", "trainee": "Up to date with modern tools and technology, always learning and adapting.", "company": "Forward-looking thinking, built for what comes next.", "short": "current tools and a habit of continuous learning." }
+  ],
+  "structure": {
+    "hours": "500",
+    "hours_label": "hours of hands-on training",
+    "hours_note": "Every track follows the same structure, so you build skills, habits and a finished project.",
+    "hours_approx": "About {n} hours",
+    "parts": [
+      { "name": "Practical Qualification Track", "desc": "Hands-on technical work in your discipline, done to real-world standards.", "percent": 60 },
+      { "name": "Professional & Occupational Track", "desc": "Communication, teamwork, discipline and the habits workplaces expect.", "percent": 30 },
+      { "name": "Graduation Project & Evaluation", "desc": "Bring it all together in a project and show what you can deliver.", "percent": 10 }
+    ]
+  },
+  "belief": {
+    "title": "Our core belief",
+    "text": "True readiness is built through practical application and disciplined habits. At MIND, we help you step into the workplace with confidence and deliver measurable value from day one."
+  },
+  "track_page": {
+    "learn_button": "What you'll learn",
+    "facts": [
+      { "title": "500 hours", "text": "of hands-on training" },
+      { "title": "3 parts", "text": "practical, professional, project" },
+      { "title": "Apply anytime", "text": "we'll contact you about the next group" },
+      { "title": "Certificate", "text": "of completion from MIND" }
+    ],
+    "for_kicker": "Who this track is for",
+    "learn_kicker": "What you'll learn",
+    "module_label": "Module {n}",
+    "parts_kicker": "How the 500 hours work",
+    "parts_title": "Three parts, one goal: ready from day one",
+    "outcomes_kicker": "What you'll leave with",
+    "outcomes_title": "More than a certificate",
+    "outcomes_text": "You'll finish with practical experience, a completed project and the 4Ms that make you someone a team can rely on.",
+    "certificate": "A MIND certificate of completion for the {track} track.",
+    "apply_title": "Start your {track} journey",
+    "apply_text": "It takes a few minutes. We'll get back to you about the next starting group.",
+    "others_title": "Explore the other tracks"
+  },
+  "forms": {
+    "sending": "Sending…",
+    "success": "Thank you! We've received your details and will contact you soon.",
+    "error": "Sorry, something went wrong. Please try again, or message us on WhatsApp.",
+    "not_configured": "Online sending isn't switched on yet. Please message us on WhatsApp for now."
+  },
+  "footer": {
+    "about": "A practical training and career-readiness company, bridging the gap between education and the real workplace.",
+    "values": "Masterful · Mature · Moral · Modern",
+    "programs": "Programs",
+    "company": "MIND",
+    "contact": "Contact",
+    "rights": "MIND Training Company"
+  }
+}

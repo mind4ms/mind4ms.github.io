@@ -1,0 +1,58 @@
+{
+  "meta": {
+    "title": "Electrical Engineering track | MIND",
+    "description": "The MIND Electrical Engineering track: 500 hours of hands-on training, a graduation project and a certificate of completion."
+  },
+  "name": "Electrical Engineering",
+  "title": "Electrical Engineering track",
+  "summary": "Practice the design and documentation work that electrical teams deliver every day.",
+  "intro": "Move from circuit theory to the design work electrical engineers deliver on real projects. Practice calculations, drawings and documentation, and finish with a project that shows your skills.",
+  "for": {
+    "title": "From theory to design work",
+    "text": "If you know the theory but want to feel ready on your first day at work, this track is for you.",
+    "items": [
+      {
+        "who": "Final-year electrical engineering students",
+        "text": "who want practical design experience."
+      },
+      {
+        "who": "Fresh graduates",
+        "text": "preparing for design offices, contractors or sites."
+      },
+      {
+        "who": "Early-career engineers",
+        "text": "who want stronger practical skills and professional habits."
+      }
+    ]
+  },
+  "learn": {
+    "title": "Skills you'll use on real projects",
+    "sample_note": "Sample modules: replace with MIND's syllabus",
+    "modules": [
+      {
+        "title": "Electrical drawings and schematics",
+        "text": "Read and produce the drawings electrical teams work from."
+      },
+      {
+        "title": "Load calculations and sizing",
+        "text": "Calculate loads and size cables, breakers and equipment."
+      },
+      {
+        "title": "Building power and lighting design",
+        "text": "Lay out power and lighting systems for real buildings."
+      },
+      {
+        "title": "Protection and earthing",
+        "text": "Understand how systems are protected and kept safe."
+      },
+      {
+        "title": "Codes and standards",
+        "text": "Check designs against the codes the industry uses."
+      },
+      {
+        "title": "Technical documentation",
+        "text": "Prepare specifications, reports and handover documents."
+      }
+    ]
+  }
+}

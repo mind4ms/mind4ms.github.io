@@ -1,0 +1,15 @@
+{
+  "meta": { "title": "FAQ | MIND Training Company", "description": "Answers to common questions about joining MIND: who can apply, program length, start dates, fees and certificates." },
+  "hero": { "title": "Frequently asked questions", "text": "Everything you need to know before you apply. Can't find your answer? We're happy to help." },
+  "items": [
+    { "q": "Who can join MIND?", "a": "University students, fresh graduates and early-career engineers who want to be ready for the workplace. We're starting with engineering: Civil, Electrical, Mechanical and Project Management." },
+    { "q": "How long is the program?", "a": "The Core Training Program is 500 hours of hands-on training: 60% practical qualification, 30% professional and occupational skills, and 10% graduation project and evaluation." },
+    { "q": "When does the next group start?", "a": "You can apply any time. Once you apply, we'll contact you about the next starting group for your track." },
+    { "q": "How much does it cost?", "a": "Apply or contact us, and we'll share the fees and options for your track." },
+    { "q": "Do I get a certificate?", "a": "Yes. When you complete the program, you receive a MIND certificate of completion." },
+    { "q": "Which track should I choose?", "a": "Usually the one closest to your degree or the career you want. If you're not sure, apply anyway and tell us; we'll help you decide." },
+    { "q": "Is the training practical or theoretical?", "a": "Practical. Most of your time goes into hands-on work, and the program ends with a graduation project that shows what you can deliver." },
+    { "q": "I'm an employer. Can we work with MIND?", "a": "Yes. Contact us to talk about hiring MIND graduates or working together." }
+  ],
+  "ask": { "title": "Still have a question?", "text": "Send us a message or chat with us on WhatsApp.", "button": "Contact us" }
+}
